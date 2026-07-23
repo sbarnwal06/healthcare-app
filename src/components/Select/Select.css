@@ -1,0 +1,16 @@
+.select-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.select-group select {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+.select-group select:focus {
+    outline: none;
+    border-color: #1976d2;
+}
